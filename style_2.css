@@ -1,0 +1,85 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+  }
+  
+  body{
+    font-family: Arial, Helvetica, sans-serif;
+    background:#000;
+  }
+  
+  .hero{
+    display:flex;
+    min-height:70vh;
+    width:100%;
+  }
+  
+  .content{
+    width:32%;
+    background:#f76310;
+    color:black;
+    padding:48px 32px;
+    display:flex;
+    flex-direction:column;
+    justify-content:flex-start;
+  }
+  
+  .meta{
+    display:flex;
+    gap:24px;
+    margin-bottom:40px;
+    font-size:14px;
+  }
+  
+  h1{
+    font-size:clamp(2.5rem,4vw,5rem);
+    line-height:0.95;
+    font-weight:900;
+    margin-bottom:40px;
+  }
+  
+  p{
+    max-width:420px;
+    font-size:1.5rem;
+    line-height:1.2;
+  }
+  
+  .artwork{
+    width:68%;
+    overflow:hidden;
+    position:relative;
+  }
+  
+  #p5-container{
+    width:100%;
+    height:100%;
+  }
+  
+  #p5-container canvas{
+    display:block;
+    width:100% !important;
+    height:100% !important;
+  }
+  
+  /* mobiel */
+  
+  @media (max-width:900px){
+  
+    .hero{
+      flex-direction:column;
+    }
+  
+    .content{
+      width:100%;
+    }
+  
+    .artwork{
+      width:100%;
+      height:50vh;
+    }
+  
+    p{
+      font-size:1.1rem;
+    }
+  }
