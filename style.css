@@ -9,11 +9,58 @@ body{
     color:white;
     font-family:Arial, Helvetica, sans-serif;
 }
-
+/* 
 .hero{
     width:100%;
     height:clamp(250px, 45vw, 600px);
     overflow:hidden;
+} */
+
+.hero{
+    position: relative;
+    width:100%;
+    height:clamp(250px, 45vw, 600px);
+    overflow:hidden;
+}
+
+.overlay{
+    position:absolute;
+    inset:0;
+    background:rgba(0,0,0,.75);
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    gap:20px;
+
+    opacity:0;
+    transition:opacity .3s ease;
+}
+
+.hero:hover .overlay{
+    opacity:1;
+}
+
+.overlay p{
+    color:white;
+    font-size:1.2rem;
+    text-align:center;
+}
+
+.download-btn{
+    padding:14px 28px;
+    background:white;
+    color:black;
+    text-decoration:none;
+    border-radius:8px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.download-btn:hover{
+    background:#95623C;
+    color:white;
 }
 
 #p5-container{
@@ -36,7 +83,7 @@ canvas{
 
 .card{
     width:420px;
-    background:#50803B;
+    background:#95623C;
     color:black;
     padding:40px;
 }
@@ -53,6 +100,20 @@ canvas{
     line-height:1.4;
 }
 
+.btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 24px;
+    background-color: #fff;
+    color: #95623C;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: #333;
+}
 .info{
     flex:1;
     display:grid;

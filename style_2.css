@@ -61,6 +61,20 @@
     width:100% !important;
     height:100% !important;
   }
+  .btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 24px;
+    background-color: #fff;
+    color: #95623C;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: #333;
+}
   
   /* mobiel */
   
